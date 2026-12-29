@@ -18,7 +18,7 @@
         { "name": "C#", "icon": "csharp" },
         { "name": "ASP.NET MVC", "icon": "asp-net-mvc" },
         { "name": "ASP.NET Core", "icon": "asp-net-core" },
-        { "name": "EF Core", "letters": "EF" },
+        { "name": "EF Core", "icon": "ef-core" },
         { "name": "LINQ", "letters": "LQ" },
         { "name": "REST API", "letters": "{ }" }
       ]
@@ -27,7 +27,7 @@
       "group": "Front end",
       "tools": [
         { "name": "Blazor", "icon": "blazor" },
-        { "name": "MudBlazor", "letters": "MB" },
+        { "name": "MudBlazor", "icon": "mudblazor" },
         { "name": "JavaScript", "icon": "javascript" },
         { "name": "jQuery", "icon": "jquery" },
         { "name": "Knockout.js", "letters": "KO" },
@@ -137,9 +137,17 @@
   ],
   "featuredProject": {
     "name": "Defensely",
-    "label": "Ongoing project",
-    "text": "A web app where students practice their thesis defense. I am its product owner and primary developer.",
-    "builtWith": "Blazor on .NET 10, MudBlazor, EF Core, SQL Server"
+    "label": "In Development",
+    "logo": "assets/projects/defensely-logo.svg",
+    "tagline": "AI-powered thesis and capstone defense preparation.",
+    "text": "Building a web app that helps students practice defending their research through AI-powered mock defense sessions.",
+    "builtWith": [
+      { "name": "Blazor", "icon": "blazor" },
+      { "name": ".NET 10", "icon": "dotnet" },
+      { "name": "MudBlazor", "icon": "mudblazor" },
+      { "name": "EF Core", "icon": "ef-core" },
+      { "name": "SQL Server", "icon": "sql-server" }
+    ]
   },
   "projects": [
     {

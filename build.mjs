@@ -59,13 +59,22 @@ ${when(p.links, (l) => `<p class="card-links">${each(l, (a) => `<a href="${esc(a
 </li>`;
 
 const f = c.featuredProject;
+const line = 'viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"';
 const featured = f && `<article class="featured">
-<div>
+${when(f.logo, () => `<img class="featured-logo" src="${file(f.logo)}" alt="" width="150" height="150">`)}
+<div class="featured-text">
+<div class="featured-head">
 <h3>${esc(f.name)}</h3>
-<p class="accent">${esc(f.label)}</p>
+${when(f.label, (l) => `<p class="pill"><svg ${line}><path d="m7 7-5 5 5 5M17 7l5 5-5 5M14 4l-4 16"/></svg>${esc(l)}</p>`)}
+</div>
+${when(f.tagline, (t) => `<p class="tagline">${esc(t)}</p>`)}
 <p>${esc(f.text)}</p>
 </div>
-${when(f.builtWith, (b) => `<div><h4>Built with</h4><p>${esc(b)}</p></div>`)}
+${when(f.builtWith, (b) => `<div class="built">
+<h4><svg ${line}><path d="m12 2 10 5-10 5L2 7zM2 12l10 5 10-5M2 17l10 5 10-5"/></svg>Built with</h4>
+<ul>${each(b, tool)}</ul>
+</div>`)}
+<svg class="waves" viewBox="0 0 400 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 120c60-30 110-42 170-26 50 13 80 26 110 26z"/><path d="M150 120C260 105 280 0 400 0v120z"/><path d="M250 120c60-8 80-68 150-68v68z"/></svg>
 </article>`;
 
 const degree = (e) => `<div class="degree">
