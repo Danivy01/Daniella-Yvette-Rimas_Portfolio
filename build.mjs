@@ -80,7 +80,7 @@ ${when(f.builtWith, (b) => `<div class="built">
 const degree = (e) => `<div class="degree">
 <h4>${esc(e.degree)}</h4>
 ${when(e.honor, (h) => `<p class="accent">${esc(h)}</p>`)}
-<p>${esc(e.school)}<br>${esc(e.date)}</p>
+<p>${esc(e.school)}${when(e.date, (d) => `<br>${esc(d)}`)}</p>
 </div>`;
 
 const cert = (k) => `<li><img src="assets/icons/badge.svg" alt="" width="38" height="38"><div>
