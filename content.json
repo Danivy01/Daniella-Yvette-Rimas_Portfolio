@@ -1,0 +1,202 @@
+{
+  "name": "Daniella Yvette Rimas",
+  "greeting": "Hi, I'm Daniella",
+  "title": "Full-Stack .NET Developer",
+  "intro": "I build business web apps with C#, ASP.NET and SQL Server. My UI/UX background helps me make them clear and easy to use.",
+  "location": "Sto. Tomas, Batangas",
+  "email": "daniellayvetterimas@gmail.com",
+  "siteUrl": "https://daniella-yvette-rimas.netlify.app/",
+  "links": {
+    "linkedin": "https://www.linkedin.com/in/daniella-yvette-rimas/",
+    "github": "https://github.com/Danivy01",
+    "resume": "https://drive.google.com/file/d/16ssD7CdpQibN9QXu36lwEXGkRu29jLZW/view?usp=sharing"
+  },
+  "stack": [
+    {
+      "group": "Back end",
+      "tools": [
+        { "name": "C#", "icon": "csharp" },
+        { "name": "ASP.NET MVC", "icon": "asp-net-mvc" },
+        { "name": "ASP.NET Core", "icon": "asp-net-core" },
+        { "name": "EF Core", "letters": "EF" },
+        { "name": "LINQ", "letters": "LQ" },
+        { "name": "REST API", "letters": "{ }" }
+      ]
+    },
+    {
+      "group": "Front end",
+      "tools": [
+        { "name": "Blazor", "icon": "blazor" },
+        { "name": "MudBlazor", "letters": "MB" },
+        { "name": "JavaScript", "icon": "javascript" },
+        { "name": "jQuery", "icon": "jquery" },
+        { "name": "Knockout.js", "letters": "KO" },
+        { "name": "Bootstrap", "icon": "bootstrap" },
+        { "name": "HTML", "icon": "html" },
+        { "name": "CSS", "icon": "css" }
+      ]
+    },
+    {
+      "group": "Database",
+      "tools": [
+        { "name": "SQL Server", "icon": "sql-server" },
+        { "name": "MySQL", "icon": "mysql" }
+      ]
+    },
+    {
+      "group": "Tools",
+      "tools": [
+        { "name": "Git", "icon": "git" },
+        { "name": "GitHub", "icon": "github" },
+        { "name": "GitHub Actions", "icon": "github-actions" },
+        { "name": "xUnit", "letters": "xU" },
+        { "name": "Figma", "icon": "figma" }
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "dates": "March 2025 to present",
+      "role": "Junior Programmer",
+      "company": "MaYo Holdings Company (MHC), Inc.",
+      "summary": "As the sole developer, I translate business requirements into web applications, handling development, deployment, and ongoing system support.",
+      "work": [
+        {
+          "name": "Overtime Management System",
+          "points": [
+            "Streamlined overtime filing, approvals, validation, and night differential calculations.",
+            "Reduced records returned by 68%, API payload size by 68%, and response time by 41% through SQL query optimization."
+          ]
+        },
+        {
+          "name": "Leave Management System",
+          "points": [
+            "Developed the first phase, featuring online applications, supporting documents, and role-based approvals."
+          ]
+        },
+        {
+          "name": "Attendance & Gatepass Systems",
+          "points": [
+            "Improved attendance validation, bulk approvals, duplicate clock-in prevention, and gatepass tracking."
+          ]
+        },
+        {
+          "name": "Reporting & Performance Optimization",
+          "points": [
+            "Consolidated attendance, overtime, leave, and holiday data for payroll reporting.",
+            "Reduced page data transfer by approximately 40% and load time by 40% through asset optimization and caching fixes."
+          ]
+        }
+      ]
+    },
+    {
+      "dates": "August 2024 to June 2026",
+      "role": "Part-time IT Instructor & Capstone Adviser",
+      "company": "STI College Tanauan",
+      "points": [
+        "Delivered programming and IT instruction, guiding students in technical concepts and software development.",
+        "Advised third-year capstone teams on system analysis, design, development, and project implementation."
+      ]
+    },
+    {
+      "dates": "February to June 2024",
+      "role": "UI/UX Designer Intern",
+      "company": "Lipa Archdiocesan Social Action Commission, Inc.",
+      "summary": "Collaborated with a team to design digital solutions, from user research and wireframing to usability testing and manual QA.",
+      "work": [
+        {
+          "name": "Printing & Records Management System",
+          "points": [
+            "Designed an internal system to streamline document printing and record management, adopted by staff for daily operations."
+          ]
+        },
+        {
+          "name": "Website Redesign Proposal",
+          "points": [
+            "Evaluated the existing website, identified usability and content issues, and proposed improvements to its structure, design, and user experience."
+          ]
+        }
+      ]
+    },
+    {
+      "dates": "2023 to 2024",
+      "role": "Freelance UI/UX Designer",
+      "company": "Two Client Projects",
+      "summary": "Designed user interfaces and interactive Figma prototypes, incorporating client feedback to improve usability and align designs with project requirements.",
+      "work": [
+        {
+          "name": "Rodstark, January 2024",
+          "points": ["Designed an e-commerce website for gaming PCs, laptops, and computer components."]
+        },
+        {
+          "name": "GetGo, March to May 2023",
+          "points": ["Designed an administrative website concept for a lending company to support its operational workflows."]
+        }
+      ]
+    }
+  ],
+  "featuredProject": {
+    "name": "Defensely",
+    "label": "Ongoing project",
+    "text": "A web app where students practice their thesis defense. I am its product owner and primary developer.",
+    "builtWith": "Blazor on .NET 10, MudBlazor, EF Core, SQL Server"
+  },
+  "projects": [
+    {
+      "name": "Cyclistance website",
+      "role": "UI/UX design and front-end development",
+      "text": "A responsive site that introduces the Cyclistance app. Designed in Figma, then built with HTML, CSS, Bootstrap and JavaScript.",
+      "image": "assets/projects/cyclistance-website.webp",
+      "imageText": "Cyclistance landing page on a laptop and a phone",
+      "links": [{ "text": "Live site", "url": "https://cyclistance-website.vercel.app/" }]
+    },
+    {
+      "name": "Cyclistance app",
+      "role": "UI/UX design, college capstone",
+      "text": "An Android app where a cyclist in trouble can send a distress signal to cyclists nearby.",
+      "image": "assets/projects/cyclistance-app.webp",
+      "imageText": "Four Cyclistance app screens with a map and a rescue request"
+    },
+    {
+      "name": "Rodstark",
+      "role": "UI/UX design, freelance",
+      "text": "An online store for gaming PCs, laptops and computer parts.",
+      "image": "assets/projects/rodstark.webp",
+      "imageText": "Rodstark store page with a graphics card, gaming PCs and a laptop"
+    },
+    {
+      "name": "GetGo",
+      "role": "UI/UX design, freelance",
+      "text": "An admin website concept for a lending company, where each branch has its own workspace.",
+      "image": "assets/projects/getgo.webp",
+      "imageText": "GetGo admin login screen on a laptop"
+    }
+  ],
+  "education": [
+    {
+      "degree": "BS Information Technology, Major in Business Analytics",
+      "honor": "Cum Laude",
+      "school": "Batangas State University, JPLPC Malvar Campus",
+      "date": "June 2024"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "C# Programming",
+      "issuer": "STI exam-based certification, April 2026",
+      "url": "https://drive.google.com/file/d/1hDpSeX3b-CuU_4TOKl16OUNhfzJcMbLd/view"
+    },
+    {
+      "name": "Database Management",
+      "issuer": "STI exam-based certification, April 2026",
+      "url": "https://drive.google.com/file/d/1hDpSeX3b-CuU_4TOKl16OUNhfzJcMbLd/view"
+    },
+    {
+      "name": "Web Development",
+      "issuer": "STI exam-based certification, April 2026",
+      "url": "https://drive.google.com/file/d/1hDpSeX3b-CuU_4TOKl16OUNhfzJcMbLd/view"
+    }
+  ],
+  "about": "I started in UI/UX design and moved into .NET development to expand my skills and knowledge. Now I can take a system from the first wireframe to deployment.",
+  "contact": { "heading": "Let's talk", "text": "Email me about .NET and Blazor work." }
+}
