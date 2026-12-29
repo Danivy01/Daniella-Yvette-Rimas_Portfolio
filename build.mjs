@@ -49,7 +49,7 @@ ${when(j.work, (w) => `<ul class="job-work">${each(w, (i) => `<li><h4>${esc(i.na
 </li>`;
 
 const project = (p) => `<li class="card">
-${when(p.image, () => `<img src="${file(p.image)}" alt="${esc(p.imageText ?? '')}" width="1200" height="720" loading="lazy">`)}
+${when(p.image, () => `<div class="shot"><img src="${file(p.image)}" alt="${esc(p.imageText ?? '')}" width="1200" height="720" loading="lazy"></div>`)}
 <div class="card-body">
 <h3>${esc(p.name)}</h3>
 <p class="accent">${esc(p.role)}</p>
