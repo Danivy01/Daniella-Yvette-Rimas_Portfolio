@@ -204,6 +204,10 @@
       "url": "https://drive.google.com/file/d/1hDpSeX3b-CuU_4TOKl16OUNhfzJcMbLd/view"
     }
   ],
-  "about": "I started in UI/UX design and moved into .NET development to expand my skills and knowledge. Now I can take a system from the first wireframe to deployment.",
+  "about": [
+    "I started in UI/UX design, working on freelance projects and an internal system that staff use in their daily work. I moved into .NET development to expand my skills and knowledge, so now I can take a system from the first wireframe to deployment.",
+    "Today I work as the sole developer at MaYo Holdings Company, turning business requirements into web apps. I also spent almost two years teaching programming and advising capstone teams, so I am used to explaining technical ideas in simple words.",
+    "Outside work, I am building Defensely, a web app that helps students practice their thesis defense."
+  ],
   "contact": { "heading": "Let's talk", "text": "Email me about .NET and Blazor work." }
 }

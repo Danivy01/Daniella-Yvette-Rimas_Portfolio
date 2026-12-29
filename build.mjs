@@ -17,9 +17,9 @@ const file = (path) => {
 const away = 'target="_blank" rel="noopener"';
 
 const sections = [
+  ['About', 'about'],
   ['Experience', 'experience'],
   ['Projects', 'projects'],
-  ['About', 'about'],
   ['Contact', 'contact'],
 ];
 const nav = sections.map(([text, id]) => `<a href="#${id}">${text}</a>`).join('');
@@ -131,6 +131,11 @@ const html = `<!DOCTYPE html>
 <div class="hero-art">${svg('assets/art/daniella.svg')}</div>
 </div></section>
 
+<section class="about" id="about"><div class="wrap">
+<div><h2>About me</h2>${each(c.about, (p) => `<p>${esc(p)}</p>`)}</div>
+<div>${svg('assets/art/design-to-code.svg')}</div>
+</div></section>
+
 <section class="stack" id="stack"><div class="wrap">
 <h2>Tech stack</h2>
 ${each(c.stack, (g) => `<div class="stack-group"><h3>${esc(g.group)}</h3><ul>${each(g.tools, tool)}</ul></div>`)}
@@ -163,11 +168,6 @@ ${each(c.certifications, cert)}
 </ul>
 </div>
 </div>
-</div></section>
-
-<section class="about" id="about"><div class="wrap">
-<div><h2>About me</h2><p>${esc(c.about)}</p></div>
-<div>${svg('assets/art/design-to-code.svg')}</div>
 </div></section>
 </main>
 
