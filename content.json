@@ -204,10 +204,18 @@
       "url": "https://drive.google.com/file/d/1hDpSeX3b-CuU_4TOKl16OUNhfzJcMbLd/view"
     }
   ],
-  "about": [
-    "I started in UI/UX design, working on freelance projects and an internal system that staff use in their daily work. I moved into .NET development to expand my skills and knowledge, so now I can take a system from the first wireframe to deployment.",
-    "Today I work as the sole developer at MaYo Holdings Company, turning business requirements into web apps. I also spent almost two years teaching programming and advising capstone teams, so I am used to explaining technical ideas in simple words.",
-    "Outside work, I am building Defensely, a web app that helps students practice their thesis defense."
-  ],
+  "about": {
+    "photo": "assets/art/daniella-photo.webp",
+    "text": [
+      "**I started in UI/UX design**, creating user-centered interfaces and internal systems. I later transitioned into .NET development to bring those designs to life, from understanding requirements to deployment.",
+      "Today, I work as the sole developer at MaYo Holdings Company, translating business needs into practical web applications. My experience in teaching and capstone advising also helps me explain technical concepts clearly and collaborate with different stakeholders.",
+      "Outside work, I'm building [Defensely](#projects), a web application that helps students practice their thesis defense."
+    ],
+    "roles": [
+      { "name": "Developer", "icon": "laptop" },
+      { "name": "UI/UX Designer", "icon": "pen" },
+      { "name": "Educator", "icon": "cap" }
+    ]
+  },
   "contact": { "heading": "Let's talk", "text": "Email me about .NET and Blazor work." }
 }

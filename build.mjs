@@ -31,6 +31,28 @@ const social = [
   ['Resume', c.links.resume, 'resume'],
 ];
 
+const line = 'viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"';
+const roleIcons = {
+  laptop: 'M5 4h14v11H5zM2 19h20M10 8l-2 1.5L10 11M14 8l2 1.5L14 11',
+  pen: 'm12 3 5 9-3 6h-4l-3-6zM12 3v8M10 21h4',
+  cap: 'm12 4 10 5-10 5L2 9zM6 11.5V16c3 3 9 3 12 0v-4.5M22 9v6',
+};
+// Text may use **bold** and [text](link).
+const rich = (value) => esc(value)
+  .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
+  .replace(/\[(.+?)\]\((.+?)\)/g, '<a href="$2">$1</a>');
+
+// The photo has a see-through background, so the head can rise above the frame.
+const frame = 'M120 114 420 103Q490 100 490 170V512Q490 580 424 582L90 590Q16 592 22 518L48 188Q54 118 120 114Z';
+const portrait = (photo) => `<svg class="portrait" viewBox="0 30 560 620" role="img" aria-label="Photo of ${esc(c.name)}">
+<defs><clipPath id="in-frame"><path d="${frame}"/><path d="M140 0h260v300H140z"/></clipPath><clipPath id="low"><path d="M0 330h560v320H0z"/></clipPath></defs>
+<path d="M470 330c70 10 80 60 64 118-24 88-46 176-150 180-70 2-130-22-190-50z" fill="#c9b2f0"/>
+<path d="${frame}" fill="#e0d0fb" stroke="#fff" stroke-width="7"/>
+<image href="${file(photo)}" x="-52" y="0" width="630" height="599" clip-path="url(#in-frame)"/>
+<path d="${frame}" fill="none" stroke="#fff" stroke-width="7" clip-path="url(#low)"/>
+<path d="M452 80V58M478 84l14-20M494 98l18-10" fill="none" stroke="#6b4fb3" stroke-width="9" stroke-linecap="round"/>
+</svg>`;
+
 const tool = (t) => `<li>${
   t.icon
     ? `<img src="${file(`assets/icons/${t.icon}.svg`)}" alt="" width="34" height="34">`
@@ -59,7 +81,6 @@ ${when(p.links, (l) => `<p class="card-links">${each(l, (a) => `<a href="${esc(a
 </li>`;
 
 const f = c.featuredProject;
-const line = 'viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"';
 const featured = f && `<article class="featured">
 ${when(f.logo, () => `<img class="featured-logo" src="${file(f.logo)}" alt="" width="150" height="150">`)}
 <div class="featured-text">
@@ -131,10 +152,13 @@ const html = `<!DOCTYPE html>
 <div class="hero-art">${svg('assets/art/daniella.svg')}</div>
 </div></section>
 
-<section class="about" id="about"><div class="wrap">
-<div><h2>About me</h2>${each(c.about, (p) => `<p>${esc(p)}</p>`)}</div>
-<div>${svg('assets/art/design-to-code.svg')}</div>
-</div></section>
+<section class="about" id="about"><div class="wrap"><div class="about-panel">
+<div class="about-text"><h2>About me</h2>
+${each(c.about.text, (p) => `<p>${rich(p)}</p>`)}
+${when(c.about.roles, (r) => `<ul class="roles">${each(r, (x) => `<li><svg ${line}><path d="${roleIcons[x.icon]}"/></svg>${esc(x.name)}</li>`)}</ul>`)}
+</div>
+${portrait(c.about.photo)}
+</div></div></section>
 
 <section class="stack" id="stack"><div class="wrap">
 <h2>Tech stack</h2>
